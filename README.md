@@ -1,5 +1,3 @@
-# LSQ_6
-This is the Solution to List, Stack and Queue  Solution VI
 # 📈 Problem 6: Find Maximum Element in Stack
 
 ## 📌 Objective
@@ -17,3 +15,8 @@ The program iterates through the stack to find the highest value. It assumes the
 - Max comparison logic
 
 ## 📎 Output Example
+
+```text
+4
+The largest element is 472
+```
